@@ -1,5 +1,3 @@
-## Hello AFrame
-
 [AFrame](https://aframe.io/docs/1.7.0/introduction/) is a HTML-based framework to develop virtual reality experiences and not only. Behind the scene, it is [Three.js](https://threejs.org/) doing all the heavy lifting. A _Hello World scene_ in AFrame requires just few HTML lines to run  
 
 Setup a Visual Studio Code work space by adding your project's folder, and ensure that the `Live Server` extension is installed, `View -> Extensions` or `Ctrl+Shift+X`.
