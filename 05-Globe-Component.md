@@ -37,7 +37,7 @@ Multiple instances of the Globe can be created with their own texture, by changi
 <a-entity id="moon" class="collidable" position="0.7 0 0" scale="0.00075 0.00075 0.00075" globe="globe-image-url: https://upload.wikimedia.org/wikipedia/commons/2/26/Solarsystemscope_texture_2k_moon.jpg;"> </a-entity>
 ```
 
-![Moon and Globe](https://github.com/vsigno/00WebXR/blob/main/assets/img/globe04.jpg)
+![Moon and Globe](https://github.com/vsigno/00Globe/blob/main/assets/img/globe04.jpg)
 
 > [!NOTE]
 > A simple animation can be created by placing the moon entity inside another entity (e.g. moon orbit) and adding an _animation_ property
