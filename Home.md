@@ -12,5 +12,5 @@ authors: Valerio Signorelli -->
 - visualise data using the [AFrame globe component](https://github.com/vasturiano/aframe-globe-component)
 - create an immersive environment
 
-![Final Result ](https://github.com/vsigno/00WebXR/blob/main//assets/img/globe00.jpg)
+![Final Result ](https://github.com/vsigno/00Globe/blob/main//assets/img/globe00.jpg)
 
