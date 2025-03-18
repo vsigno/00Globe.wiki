@@ -81,4 +81,4 @@ As in the previous examples, add the new component to an empty `entity`, but wit
 > The Globe Component provides different forms of visualisation, such as arc links, labels, path lines, and extruded polygon. More information on the GitHub Repository of the [Globe Component](https://github.com/vasturiano/aframe-globe-component)
 
 
-![Final Arc feed](https://github.com/vsigno/00WebXR/blob/main/assets/img/globe07.jpg)
+![Final Arc feed](https://github.com/vsigno/00Globe/blob/main/assets/img/globe07.jpg)
