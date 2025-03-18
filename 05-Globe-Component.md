@@ -27,7 +27,7 @@ The component `globe` has two additional properties `globe-image-url` and `bump-
 >[!NOTE]
 > local production and development versions of the [Globe Component](https://github.com/vasturiano/aframe-globe-component/tree/master/dist); local production and development versions of [AFrame](https://aframe.io/docs/1.7.0/introduction/installation.html)
 
-![Daymap Globe](https://github.com/vsigno/00WebXR/blob/main/assets/img/globe02.jpg)
+![Daymap Globe](https://github.com/vsigno/00Globe/blob/main/assets/img/globe02.jpg)
 
 ![Nightmap Globe](https://github.com/vsigno/00WebXR/blob/main/assets/img/globe03.jpg)
 
