@@ -32,8 +32,8 @@ In the `index.html` file, at the end of the `a-scene`:
 ```html
 <a-entity cursor="rayOrigin: mouse; mouseCursorStylesEnabled: true;" raycaster="objects: .collidable; interval: 100"> </a-entity>
   <a-entity id="ref" geometry="" static-body="shape: box" scale="0.0 0.0 0.0"  ></a-entity>
-  <a-troika-text id="globe-tooltip" look-at="#ref" position="0 0.4 0" width="0.5" align="center"></a-troika-text>  
-  <a-troika-text id="globe-tooltip-details" look-at="#ref" position="0 0.35 0" width="0.4" align="center" ></a-troika-text>
+  <a-troika-text id="globe-tooltip" look-at="#ref" position="0 0.4 0" font-size="0.05" align="center"></a-troika-text>
+        <a-troika-text id="globe-tooltip-details" look-at="#ref" position="0 0.35 0" font-size="0.04" align="center"></a-troika-text>
 
 ```
 
