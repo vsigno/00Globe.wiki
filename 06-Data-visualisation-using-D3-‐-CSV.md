@@ -122,7 +122,7 @@ The `d3.csv` function:
 The globe component can have multiple parameters. To visualise a label with the name of the country we can add the `labels` layer to the component just created
 
 ```js
-AFRAME.registerComponent('world-populationb',{
+AFRAME.registerComponent('world-population',{
   schema:{
     globe:{ type: 'selector' },
   },
