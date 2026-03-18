@@ -20,9 +20,9 @@ look-controls="enabled:false"
 orbit-controls="
  dampingFactor:0.1;  
   target: 0 0 0;  
-  minDistance: 5;  
-  maxDistance: 80.8;  
-  initialPosition: 25 25 25; 
+  minDistance: 0.5;  
+  maxDistance: 1;  
+  initialPosition: 0.5 0.5 0.5; 
   rotateSpeed:0.5">
 </a-entity>
 ```
