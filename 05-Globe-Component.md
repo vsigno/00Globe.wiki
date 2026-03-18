@@ -43,7 +43,7 @@ Multiple instances of the Globe can be created with their own texture, by changi
 > A simple animation can be created by placing the moon entity inside another entity (e.g. moon orbit) and adding an _animation_ property
 
 ```html
-<a-entity id="moon-orbit" position="0 0 0">
+<a-entity id="moon-orbit" position="0 0 0" animation__orbit="property: rotation; to: 0 360 0; dur: 10000; easing: linear; loop: true">
   <a-entity id="moon" 
   class="collidable" 
   position="0.7 0 0" 
